@@ -1,0 +1,60 @@
+streamlit
+ultralytics
+PyMuPDF
+pix2tex
+opencv-python
+# ============================================
+# Math Equation Extractor — Requirements
+# GPU: NVIDIA RTX 3050 (4GB VRAM)
+# CUDA: 11.8
+# Python: 3.12
+# ============================================
+
+# Core Deep Learning
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+
+# Phase 1 — Detection
+ultralytics==8.4.163
+
+# Phase 2 — Recognition
+pix2tex==0.1.4
+
+# PDF Processing
+pymupdf==1.28.2
+
+# Computer Vision
+opencv-python==5.0.0.93
+pillow==12.3.0
+
+# Data & Math
+numpy==2.5.2
+pandas==3.0.6
+scipy==1.18.1
+matplotlib==3.11.2
+
+# Transformers & Augmentation
+transformers==5.17.0
+timm==0.5.4
+albumentations==1.4.24
+
+# Frontend — Streamlit
+streamlit==1.64.0
+
+# Frontend — Custom Website
+fastapi==0.141.1
+uvicorn==0.54.0
+python-multipart==0.0.32
+
+# Utilities
+pyyaml==6.0.3
+tqdm==4.70.1
+einops==0.8.2
+
+# ============================================
+# Install PyTorch with CUDA 11.8:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#
+# Install everything else:
+# pip install -r requirements.txt
+# ============================================

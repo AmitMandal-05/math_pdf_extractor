@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Equation Extractor</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script>
+        window.MathJax = {
+            tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] },
+            startup: { pageReady: () => MathJax.startup.defaultPageReady() }
+        };
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js"></script>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">📐</div>
+            <h1>Math Equation Extractor</h1>
+            <p class="subtitle">Upload a PDF → Detect Equations → Extract LaTeX | 100% Offline</p>
+            <div class="gpu-badge" id="gpuBadge">⏳ Checking GPU...</div>
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="container">
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+            <div class="upload-box" id="dropZone">
+                <div class="upload-icon">📄</div>
+                <h3>Drag & Drop your PDF here</h3>
+                <p>or click to browse files</p>
+                <input type="file" id="fileInput" accept=".pdf" hidden>
+            </div>
+            <div id="fileInfo" class="file-info" style="display:none;">
+                <span class="file-icon">📎</span>
+                <span id="fileName"></span>
+                <span id="fileSize"></span>
+                <button class="btn-remove" id="removeFile">✕</button>
+            </div>
+        </section>
+
+        <!-- Settings -->
+        <section class="settings-section">
+            <div class="settings-grid">
+                <div class="setting-item">
+                    <label>Detection Confidence</label>
+                    <div class="range-group">
+                        <input type="range" id="confidence" min="0.1" max="0.9" step="0.05" value="0.25">
+                        <span class="range-value" id="confValue">0.25</span>
+                    </div>
+                </div>
+                <div class="setting-item">
+                    <label>PDF Quality (DPI)</label>
+                    <select id="dpi">
+                        <option value="150">150 — Fast</option>
+                        <option value="200" selected>200 — Balanced</option>
+                        <option value="300">300 — High Quality</option>
+                    </select>
+                </div>
+            </div>
+            <button class="btn-extract" id="extractBtn" disabled>🚀 Extract Equations</button>
+        </section>
+
+        <!-- Progress -->
+        <section class="progress-section" id="progressSection" style="display:none;">
+            <div class="progress-bar-track">
+                <div class="progress-bar-fill" id="progressFill"></div>
+            </div>
+            <p class="progress-text" id="progressText">Initializing pipeline...</p>
+        </section>
+
+        <!-- Error -->
+        <div class="error-box" id="errorBox" style="display:none;">
+            <span>❌</span> <span id="errorText"></span>
+        </div>
+
+        <!-- Metrics -->
+        <section class="metrics-section" id="metricsSection" style="display:none;">
+            <div class="metric-card blue">
+                <div class="metric-value" id="metricPages">0</div>
+                <div class="metric-label">📄 Pages</div>
+            </div>
+            <div class="metric-card green">
+                <div class="metric-value" id="metricTotal">0</div>
+                <div class="metric-label">🔢 Equations</div>
+            </div>
+            <div class="metric-card orange">
+                <div class="metric-value" id="metricEmbedded">0</div>
+                <div class="metric-label">📝 Embedded</div>
+            </div>
+            <div class="metric-card purple">
+                <div class="metric-value" id="metricIsolated">0</div>
+                <div class="metric-label">🔲 Isolated</div>
+            </div>
+            <div class="metric-card teal">
+                <div class="metric-value" id="metricTime">0s</div>
+                <div class="metric-label">⏱️ Time</div>
+            </div>
+        </section>
+
+        <!-- Results -->
+        <section class="results-section" id="resultsSection" style="display:none;">
+            <div class="results-header">
+                <h2>📊 Extracted Equations</h2>
+                <div class="results-controls">
+                    <select id="pageSelect"></select>
+                    <button class="btn-download" id="downloadJson">📥 JSON</button>
+                    <button class="btn-download" id="downloadLatex">📝 LaTeX</button>
+                </div>
+            </div>
+            <div class="equations-list" id="equationsList"></div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Built with ❤️ | YOLOv8 Nano (Detection) + pix2tex (Recognition) | 100% Offline | Edge AI</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

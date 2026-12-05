@@ -1,0 +1,1360 @@
+{
+  "pdf": "C:\\Users\\stuam\\AppData\\Local\\Temp\\tmpgf9h3ujy\\EWC_Glucobench.pdf",
+  "pdf_name": "EWC_Glucobench",
+  "total_pages": 6,
+  "total_equations": 90,
+  "processing_time_seconds": 217.65,
+  "confidence_threshold": 0.25,
+  "results": [
+    {
+      "page": 1,
+      "equation_id": 1,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.3469,
+      "bbox": [
+        627.47,
+        1013.33,
+        649.99,
+        1031.58
+      ],
+      "latex": "\\mathbf{A}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0001_eq001_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 2,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.2938,
+      "bbox": [
+        1443.01,
+        143.69,
+        1458.74,
+        169.63
+      ],
+      "latex": "{\\big/}\\ {\\underline{{\\bigwedge}}}\\quad",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0002_eq001_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 3,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.5527,
+      "bbox": [
+        1103.35,
+        275.22,
+        1316.2,
+        306.24
+      ],
+      "latex": "\\rightarrow~[B,3,32]",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq001_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 4,
+      "equation_on_page": 2,
+      "class": "embedded",
+      "confidence": 0.3225,
+      "bbox": [
+        1111.85,
+        378.64,
+        1298.54,
+        412.88
+      ],
+      "latex": "\\rightarrow\\ [\\bar{B},\\bar{\\ 3},128]",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq002_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 5,
+      "equation_on_page": 3,
+      "class": "embedded",
+      "confidence": 0.265,
+      "bbox": [
+        367.41,
+        474.21,
+        598.64,
+        519.77
+      ],
+      "latex": "\\left|\\quad\\quad\\quad\\quad{\\mathrm{Engineer~lag}}+\\right.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq003_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 6,
+      "equation_on_page": 4,
+      "class": "embedded",
+      "confidence": 0.4113,
+      "bbox": [
+        1111.54,
+        579.84,
+        1317.41,
+        628.98
+      ],
+      "latex": "\\begin{array}{c}{{\\displaystyle{\\int\\!\\!\\Gamma\\mathrm{fidIS}[0\\mathrm{IIIRIer}\\,\\,\\mathrm{elcoler}}}}\\\\ {{\\displaystyle{\\left(\\sqrt{-4},\\,\\,h_{i\\!\\!\\!\\equiv}\\right)}}}\\end{array}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq004_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 7,
+      "equation_on_page": 5,
+      "class": "embedded",
+      "confidence": 0.2589,
+      "bbox": [
+        1109.43,
+        796.21,
+        1318.66,
+        831.16
+      ],
+      "latex": "\\mathrm{FC\\head\\128}\\to64\\to1",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq005_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 8,
+      "equation_on_page": 6,
+      "class": "embedded",
+      "confidence": 0.2802,
+      "bbox": [
+        1016.17,
+        929.17,
+        1032.09,
+        952.8
+      ],
+      "latex": "\\underline{{\\land}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq006_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 9,
+      "equation_on_page": 7,
+      "class": "embedded",
+      "confidence": 0.8389,
+      "bbox": [
+        998.04,
+        1085.43,
+        1076.56,
+        1107.95
+      ],
+      "latex": "S\\,=\\,2",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq007_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 10,
+      "equation_on_page": 8,
+      "class": "embedded",
+      "confidence": 0.7055,
+      "bbox": [
+        964.54,
+        1118.18,
+        1199.14,
+        1147.57
+      ],
+      "latex": "-\\mathbf{\\nabla},\\mathbf{\\nabla},\\mathbf{\\nabla},\\mathbf{\\nabla}=\\mathbf{\\nabla}(\\mathbf{\\nabla}3,2,16)",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq008_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 11,
+      "equation_on_page": 9,
+      "class": "embedded",
+      "confidence": 0.5652,
+      "bbox": [
+        866.34,
+        1149.82,
+        995.21,
+        1182.32
+      ],
+      "latex": "[B,3,2,16]",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq009_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 12,
+      "equation_on_page": 10,
+      "class": "embedded",
+      "confidence": 0.6033,
+      "bbox": [
+        1175.58,
+        1150.14,
+        1241.63,
+        1180.27
+      ],
+      "latex": "\\lfloor B,1\\rfloor",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq010_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 13,
+      "equation_on_page": 11,
+      "class": "embedded",
+      "confidence": 0.7712,
+      "bbox": [
+        1441.32,
+        1150.84,
+        1526.56,
+        1171.85
+      ],
+      "latex": "B=32",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq011_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 14,
+      "equation_on_page": 12,
+      "class": "embedded",
+      "confidence": 0.6314,
+      "bbox": [
+        1300.66,
+        1298.06,
+        1351.2,
+        1325.0
+      ],
+      "latex": "({\\mathrm{rug}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq012_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 15,
+      "equation_on_page": 13,
+      "class": "embedded",
+      "confidence": 0.7217,
+      "bbox": [
+        1203.08,
+        1328.93,
+        1316.48,
+        1353.96
+      ],
+      "latex": "S\\cdot F=32",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq013_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 16,
+      "equation_on_page": 14,
+      "class": "embedded",
+      "confidence": 0.8159,
+      "bbox": [
+        1149.42,
+        1361.34,
+        1315.63,
+        1390.52
+      ],
+      "latex": "d_{m o d e l}\\,\\equiv\\,\\,128.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq014_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 17,
+      "equation_on_page": 15,
+      "class": "embedded",
+      "confidence": 0.3275,
+      "bbox": [
+        1318.92,
+        1401.17,
+        1337.17,
+        1422.6
+      ],
+      "latex": "D\\!\\!\\!\\!/",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq015_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 18,
+      "equation_on_page": 16,
+      "class": "embedded",
+      "confidence": 0.3126,
+      "bbox": [
+        351.81,
+        1425.71,
+        813.72,
+        1453.65
+      ],
+      "latex": "\\begin{array}{r l r l}{{\\Pi}S\\ \\mathrm{\\{\\vec{\\perp}}}\\mp\\nabla,\\qquad\\mathrm{fined}\\ \\,{\\bf C}\\vec{\\ldots}\\ [\\,\\exists\\,\\varpi\\,\\bigl{D}\\,{\\bf\\times}\\,{\\bf\\times}\\,\\lnot\\bigl{\\bf C}\\bigr{]}\\Theta\\,{\\vec{\\bf x}}\\,\\bigr)}\\end{array}\\quad\\begin{array}{r}{{\\bf d}}&{{\\qquad\\mathrm{for}}}\\end{array}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq016_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 19,
+      "equation_on_page": 17,
+      "class": "embedded",
+      "confidence": 0.4308,
+      "bbox": [
+        136.49,
+        1490.67,
+        230.02,
+        1521.66
+      ],
+      "latex": "\\left\\{1,3,6\\right\\}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq017_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 20,
+      "equation_on_page": 18,
+      "class": "isolated",
+      "confidence": 0.8832,
+      "bbox": [
+        998.92,
+        1450.49,
+        1441.56,
+        1573.78
+      ],
+      "latex": "\\begin{array}{c}{{P E_{(p,2i)}=\\sin\\Big(p\\,\\slash\\,\\L\\L^{(0)(0)(0)}\\L^{2i/d_{m o d e l}\\mit}\\Big)\\,,}}\\\\ {{{}}}\\\\ {{{}}}\\\\ {{{}}}\\\\ {{{\\cal P}_{(p,2i+1)}=\\cos\\Big(p\\,\\slash\\,\\L^{(1)(0)}\\L^{(2i/d_{m o d e l}\\mit}\\Big)\\ .}}\\end{array}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq018_isolated.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 21,
+      "equation_on_page": 19,
+      "class": "embedded",
+      "confidence": 0.3051,
+      "bbox": [
+        819.62,
+        1530.73,
+        838.76,
+        1553.78
+      ],
+      "latex": "\\dot{\\mathbf{d}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq019_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 22,
+      "equation_on_page": 20,
+      "class": "isolated",
+      "confidence": 0.9103,
+      "bbox": [
+        396.69,
+        1596.92,
+        571.52,
+        1663.74
+      ],
+      "latex": "\\tilde{x}_{j}\\equiv\\frac{x_{j}-p_{j}}{\\sigma_{j}},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq020_isolated.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 23,
+      "equation_on_page": 21,
+      "class": "embedded",
+      "confidence": 0.6652,
+      "bbox": [
+        1182.78,
+        1635.73,
+        1276.3,
+        1660.37
+      ],
+      "latex": "{\\cal N}\\;=\\;{\\cal A}\\;",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq021_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 24,
+      "equation_on_page": 22,
+      "class": "embedded",
+      "confidence": 0.5861,
+      "bbox": [
+        1372.59,
+        1636.14,
+        1456.87,
+        1660.54
+      ],
+      "latex": "h{\\ }\\,={\\textbf{s}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq022_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 25,
+      "equation_on_page": 23,
+      "class": "embedded",
+      "confidence": 0.6798,
+      "bbox": [
+        210.12,
+        1686.32,
+        240.01,
+        1709.11
+      ],
+      "latex": "\\textstyle H{\\dot{y}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq023_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 26,
+      "equation_on_page": 24,
+      "class": "embedded",
+      "confidence": 0.7783,
+      "bbox": [
+        1230.89,
+        1669.89,
+        1414.1,
+        1697.92
+      ],
+      "latex": "4d_{m o d e l}\\;=\\;512",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq024_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 27,
+      "equation_on_page": 25,
+      "class": "embedded",
+      "confidence": 0.5254,
+      "bbox": [
+        135.68,
+        1712.79,
+        157.24,
+        1740.89
+      ],
+      "latex": "{\\dot{y}}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq025_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 28,
+      "equation_on_page": 26,
+      "class": "isolated",
+      "confidence": 0.8768,
+      "bbox": [
+        963.02,
+        1759.56,
+        1473.63,
+        1838.35
+      ],
+      "latex": "\\mathrm{Attention}(\\cal{Q},K,V)=\\mathrm{sortmax}\\!\\left(\\frac{\\cal{Q}\\!K^{\\textsf{T}}}{\\sqrt{d_{k}}}\\right)V,",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq026_isolated.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 29,
+      "equation_on_page": 27,
+      "class": "embedded",
+      "confidence": 0.2845,
+      "bbox": [
+        162.45,
+        1839.66,
+        185.85,
+        1858.47
+      ],
+      "latex": "\\mathbf{A}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq027_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 30,
+      "equation_on_page": 28,
+      "class": "embedded",
+      "confidence": 0.6966,
+      "bbox": [
+        523.98,
+        1837.76,
+        619.05,
+        1861.82
+      ],
+      "latex": "{\\cal L}\\;\\;\\underline{{{\\cal=}}}\\;\\;6",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq028_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 31,
+      "equation_on_page": 29,
+      "class": "embedded",
+      "confidence": 0.6615,
+      "bbox": [
+        924.45,
+        1873.67,
+        949.02,
+        1897.94
+      ],
+      "latex": "d_{k}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq029_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 32,
+      "equation_on_page": 30,
+      "class": "embedded",
+      "confidence": 0.3401,
+      "bbox": [
+        135.46,
+        1905.89,
+        151.51,
+        1931.46
+      ],
+      "latex": "{\\dot{t}},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq030_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 33,
+      "equation_on_page": 31,
+      "class": "embedded",
+      "confidence": 0.5719,
+      "bbox": [
+        481.17,
+        1906.41,
+        503.85,
+        1927.52
+      ],
+      "latex": "\\boldsymbol{\\mathit{L}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq031_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 34,
+      "equation_on_page": 32,
+      "class": "embedded",
+      "confidence": 0.5122,
+      "bbox": [
+        1476.09,
+        1905.16,
+        1565.32,
+        1932.85
+      ],
+      "latex": "(128\\rightarrow)",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq032_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 35,
+      "equation_on_page": 33,
+      "class": "embedded",
+      "confidence": 0.6902,
+      "bbox": [
+        391.51,
+        1938.71,
+        456.82,
+        1961.3
+      ],
+      "latex": "i+L.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq033_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 36,
+      "equation_on_page": 34,
+      "class": "embedded",
+      "confidence": 0.7474,
+      "bbox": [
+        867.16,
+        1938.34,
+        959.39,
+        1962.23
+      ],
+      "latex": "64\\rightarrow1)",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq034_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 37,
+      "equation_on_page": 35,
+      "class": "embedded",
+      "confidence": 0.6866,
+      "bbox": [
+        335.3,
+        1972.9,
+        429.96,
+        1994.72
+      ],
+      "latex": "F\\implies16",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq035_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 38,
+      "equation_on_page": 36,
+      "class": "embedded",
+      "confidence": 0.7554,
+      "bbox": [
+        755.45,
+        1973.21,
+        834.62,
+        1994.59
+      ],
+      "latex": "P=3",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0003_eq036_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 39,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.5157,
+      "bbox": [
+        134.88,
+        147.25,
+        158.14,
+        168.59
+      ],
+      "latex": "{\\boldsymbol{F}}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq001_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 40,
+      "equation_on_page": 2,
+      "class": "embedded",
+      "confidence": 0.2863,
+      "bbox": [
+        418.25,
+        197.97,
+        436.91,
+        219.93
+      ],
+      "latex": "{\\mathit{f}},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq002_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 41,
+      "equation_on_page": 3,
+      "class": "embedded",
+      "confidence": 0.2996,
+      "bbox": [
+        1172.8,
+        201.86,
+        1473.89,
+        231.09
+      ],
+      "latex": "T=4,\\operatorname{epochs}E=45,\\;\\mathrm{st}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq003_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 42,
+      "equation_on_page": 4,
+      "class": "embedded",
+      "confidence": 0.4456,
+      "bbox": [
+        1348.33,
+        202.53,
+        1439.53,
+        227.43
+      ],
+      "latex": "E\\,=\\,4\\tilde{9},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq004_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 43,
+      "equation_on_page": 5,
+      "class": "embedded",
+      "confidence": 0.5631,
+      "bbox": [
+        1549.73,
+        202.31,
+        1566.69,
+        225.71
+      ],
+      "latex": "\\lambda",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq005_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 44,
+      "equation_on_page": 6,
+      "class": "embedded",
+      "confidence": 0.6049,
+      "bbox": [
+        1098.6,
+        235.03,
+        1341.58,
+        265.32
+      ],
+      "latex": "\\theta;\\;\\mathcal{F}\\leftarrow\\left\\{\\right\\};\\;\\Theta^{*}\\leftarrow\\{\\}\\right\\}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq006_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 45,
+      "equation_on_page": 7,
+      "class": "embedded",
+      "confidence": 0.7074,
+      "bbox": [
+        957.61,
+        272.45,
+        1016.99,
+        291.83
+      ],
+      "latex": "t\\longrightarrow1",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq007_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 46,
+      "equation_on_page": 8,
+      "class": "embedded",
+      "confidence": 0.3319,
+      "bbox": [
+        1062.82,
+        270.25,
+        1120.96,
+        293.92
+      ],
+      "latex": "\\;T\\ \\mathrm{d}{\\ {0}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq008_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 47,
+      "equation_on_page": 9,
+      "class": "embedded",
+      "confidence": 0.3383,
+      "bbox": [
+        940.75,
+        303.35,
+        1334.16,
+        331.06
+      ],
+      "latex": "D_{t}\\leftarrow\\mathrm{PREPROCESS}(D,\\mathrm{~task}\\ t)",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq009_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 48,
+      "equation_on_page": 10,
+      "class": "isolated",
+      "confidence": 0.9066,
+      "bbox": [
+        328.33,
+        287.01,
+        638.25,
+        382.08
+      ],
+      "latex": "F_{i}^{(t)}\\,=\\,{\\frac{1}{M}}\\,\\sum_{m=1}^{M}\\,\\left(\\frac{\\vartheta\\mathcal{L}_{m}}{\\vartheta\\theta_{i}}\\right)^{2},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq010_isolated.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 49,
+      "equation_on_page": 11,
+      "class": "embedded",
+      "confidence": 0.7655,
+      "bbox": [
+        214.65,
+        405.83,
+        242.07,
+        426.37
+      ],
+      "latex": "\\mathcal{M}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq011_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 50,
+      "equation_on_page": 12,
+      "class": "embedded",
+      "confidence": 0.268,
+      "bbox": [
+        423.22,
+        408.01,
+        447.38,
+        426.22
+      ],
+      "latex": "\\mathbf{o}\\mathbf{i}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq012_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 51,
+      "equation_on_page": 13,
+      "class": "embedded",
+      "confidence": 0.8027,
+      "bbox": [
+        660.0,
+        406.11,
+        695.96,
+        431.98
+      ],
+      "latex": "\\mathbb{Z}_{m}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq013_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 52,
+      "equation_on_page": 14,
+      "class": "embedded",
+      "confidence": 0.4781,
+      "bbox": [
+        1177.77,
+        403.01,
+        1330.69,
+        430.77
+      ],
+      "latex": "\\eta\\leftarrow0.5\\;\\eta_{0}(t)",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq014_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 53,
+      "equation_on_page": 15,
+      "class": "embedded",
+      "confidence": 0.6355,
+      "bbox": [
+        495.51,
+        435.03,
+        549.83,
+        458.74
+      ],
+      "latex": "\\theta^{\\star}(t)",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq015_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 54,
+      "equation_on_page": 16,
+      "class": "embedded",
+      "confidence": 0.5085,
+      "bbox": [
+        777.43,
+        440.57,
+        790.77,
+        459.8
+      ],
+      "latex": "\\boldsymbol{\\mathit{I}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq016_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 55,
+      "equation_on_page": 17,
+      "class": "embedded",
+      "confidence": 0.5196,
+      "bbox": [
+        1172.41,
+        532.48,
+        1331.9,
+        563.55
+      ],
+      "latex": "(x,y)\\in D_{t}^{\\mathrm{tran}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq017_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 56,
+      "equation_on_page": 18,
+      "class": "isolated",
+      "confidence": 0.8911,
+      "bbox": [
+        258.85,
+        552.33,
+        721.6,
+        636.14
+      ],
+      "latex": "\\mathcal{L}_{\\mathrm{EWC}}=\\sum_{t^{\\prime}<t}\\frac{\\lambda}{2}\\sum_{i}F_{i}^{(t^{\\prime})}\\left(\\theta_{i}-\\theta_{i}^{*(t^{\\prime})}\\right)^{2}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq018_isolated.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 57,
+      "equation_on_page": 19,
+      "class": "embedded",
+      "confidence": 0.3724,
+      "bbox": [
+        135.31,
+        664.01,
+        161.08,
+        683.66
+      ],
+      "latex": "{\\big.}{\\cal{O}}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq019_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 58,
+      "equation_on_page": 20,
+      "class": "embedded",
+      "confidence": 0.6416,
+      "bbox": [
+        954.83,
+        771.26,
+        1075.05,
+        801.71
+      ],
+      "latex": "\\Theta^{\\star}|t|\\stackrel{\\sim}{\\sim}\\theta",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq020_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 59,
+      "equation_on_page": 21,
+      "class": "isolated",
+      "confidence": 0.9052,
+      "bbox": [
+        330.34,
+        791.16,
+        639.18,
+        885.5
+      ],
+      "latex": "\\mathcal{L}_{\\mathrm{MSE}}\\stackrel{1}{=}\\frac{1}{B}\\sum_{b=1}^{B}\\left(\\dot{y}_{b}-y_{b}\\right)^{2},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq021_isolated.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 60,
+      "equation_on_page": 22,
+      "class": "isolated",
+      "confidence": 0.785,
+      "bbox": [
+        355.34,
+        965.38,
+        616.46,
+        998.79
+      ],
+      "latex": "\\mathcal{L}_{\\mathrm{total}}=\\mathcal{L}_{\\mathrm{MSE}}+\\mathcal{L}_{\\mathrm{EWC}}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq022_isolated.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 61,
+      "equation_on_page": 23,
+      "class": "embedded",
+      "confidence": 0.3382,
+      "bbox": [
+        811.2,
+        1035.69,
+        834.94,
+        1058.76
+      ],
+      "latex": "\\mathbf{A}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq023_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 62,
+      "equation_on_page": 24,
+      "class": "embedded",
+      "confidence": 0.2688,
+      "bbox": [
+        775.43,
+        1071.87,
+        798.73,
+        1092.67
+      ],
+      "latex": "{\\bar{r}}_{J0}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq024_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 63,
+      "equation_on_page": 25,
+      "class": "embedded",
+      "confidence": 0.5533,
+      "bbox": [
+        1293.66,
+        1071.04,
+        1347.11,
+        1095.75
+      ],
+      "latex": "\\scriptstyle{\\mathrm{vale}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq025_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 64,
+      "equation_on_page": 26,
+      "class": "embedded",
+      "confidence": 0.4138,
+      "bbox": [
+        136.23,
+        1099.81,
+        197.65,
+        1126.42
+      ],
+      "latex": "0.57\\eta_{0}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq026_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 65,
+      "equation_on_page": 27,
+      "class": "embedded",
+      "confidence": 0.5888,
+      "bbox": [
+        1263.28,
+        1111.1,
+        1366.91,
+        1140.87
+      ],
+      "latex": "1.57\\times10^{c}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq027_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 66,
+      "equation_on_page": 28,
+      "class": "embedded",
+      "confidence": 0.4964,
+      "bbox": [
+        1238.25,
+        1263.46,
+        1408.22,
+        1290.2
+      ],
+      "latex": "70^{10}9_{U}\\ /\\ 159_{U}\\ /\\ 159_{C}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0004_eq028_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 67,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.2708,
+      "bbox": [
+        927.69,
+        196.83,
+        1110.96,
+        249.12
+      ],
+      "latex": "\\begin{array}{r l}{{\\left|\\begin{array}{c l}{{\\displaystyle\\left|\\begin{array}{c}{{}}&{{}}\\end{array}}}\\end{array}\\right|\\prod_{\\scriptstyle=\\;=\\;=\\;=\\;=\\;=\\;\\;}^{\\prime}\\iint_{\\scriptstyle\\Delta|\\beta\\in\\mathbf{f}(\\Sigma|\\tilde{\\psi}|)\\in\\mathbb{R}|\\cap\\rangle|\\tilde{\\Theta}|\\right.,\\left\\{\\tilde{\\psi}_{|\\Delta}|\\tilde{\\phi}|\\right\\}\\left\\{\\tilde{\\psi}_{|\\Delta}^{\\oplus}|\\tilde{\\psi}_{|\\widetilde{\\phi}|}\\right\\}\\right|}\\\\ {{}}&{{}}\\\\ {{}}&{{}}&{{}}\\\\ {{\\mathrm{~}=\\;=\\;\\;}}&{{}}\\\\ {{\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\quad{\\qquad\\qquad\\qquad\\qquad\\quad\\quad{\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad\\qquad",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq001_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 68,
+      "equation_on_page": 2,
+      "class": "embedded",
+      "confidence": 0.2508,
+      "bbox": [
+        930.49,
+        214.36,
+        1108.84,
+        248.82
+      ],
+      "latex": "\\mathrm{10}\\left|\\begin{array}{c l l l}{{-=}}&{{\\star20^{19}98111\\ 959617\\,960119}}\\\\ {{\\mid-}}&{{\\ast20^{4}9\\ \\mathrm{Mat{9in}\\ (100\\mathrm{Peun}\\bar{\\theta})}}\\\\ {{-}}&{{\\dots-{\\ --{\\acute{\\textstyle-}}}-{\\lVert{\\textstyle-}}-{\\boldsymbol{\\ --}}-{\\boldsymbol{\\ --}}-{\\boldsymbol{\\ --}}-{\\boldsymbol{\\ --}}-{\\boldsymbol{\\ --}}-{\\boldsymbol{\\ --}}-{\\boldsymbol{\\ --}}-{\\boldsymbol{\\ --}}-{\\boldsymbol{\\ --}}}\\end{array}\\right|}}\\end{array}\\right|",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq002_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 69,
+      "equation_on_page": 3,
+      "class": "embedded",
+      "confidence": 0.3448,
+      "bbox": [
+        610.77,
+        338.07,
+        628.28,
+        356.68
+      ],
+      "latex": "\\boldsymbol{\\vartheta}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq003_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 70,
+      "equation_on_page": 4,
+      "class": "embedded",
+      "confidence": 0.3232,
+      "bbox": [
+        604.49,
+        426.17,
+        631.82,
+        447.41
+      ],
+      "latex": "32",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq004_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 71,
+      "equation_on_page": 5,
+      "class": "embedded",
+      "confidence": 0.3391,
+      "bbox": [
+        1022.17,
+        606.62,
+        1037.19,
+        620.13
+      ],
+      "latex": "{\\mathfrak{s o}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq005_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 72,
+      "equation_on_page": 6,
+      "class": "embedded",
+      "confidence": 0.3532,
+      "bbox": [
+        1102.09,
+        606.7,
+        1120.02,
+        623.73
+      ],
+      "latex": "\\scriptstyle100",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq006_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 73,
+      "equation_on_page": 7,
+      "class": "embedded",
+      "confidence": 0.3455,
+      "bbox": [
+        1341.53,
+        606.91,
+        1361.35,
+        621.88
+      ],
+      "latex": "250",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq007_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 74,
+      "equation_on_page": 8,
+      "class": "embedded",
+      "confidence": 0.2645,
+      "bbox": [
+        1423.37,
+        606.75,
+        1443.88,
+        620.92
+      ],
+      "latex": "3{\\dot{0}}0",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq008_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 75,
+      "equation_on_page": 9,
+      "class": "embedded",
+      "confidence": 0.3587,
+      "bbox": [
+        1422.87,
+        701.17,
+        1486.07,
+        724.24
+      ],
+      "latex": "\\pm20\\nabla_{0}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq009_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 76,
+      "equation_on_page": 10,
+      "class": "embedded",
+      "confidence": 0.3423,
+      "bbox": [
+        366.49,
+        854.65,
+        383.41,
+        873.39
+      ],
+      "latex": "\\left.\\right]_{}^{}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq010_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 77,
+      "equation_on_page": 11,
+      "class": "embedded",
+      "confidence": 0.3409,
+      "bbox": [
+        366.77,
+        912.85,
+        384.95,
+        932.59
+      ],
+      "latex": "\\left.\\right]_{\\begin{array}{l}{1}\\end{array}}\\right.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq011_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 78,
+      "equation_on_page": 12,
+      "class": "embedded",
+      "confidence": 0.372,
+      "bbox": [
+        281.69,
+        944.49,
+        295.86,
+        960.82
+      ],
+      "latex": "{\\mathbf{\\pi}}_{\\theta}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq012_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 79,
+      "equation_on_page": 13,
+      "class": "embedded",
+      "confidence": 0.3296,
+      "bbox": [
+        363.94,
+        943.29,
+        388.95,
+        960.98
+      ],
+      "latex": "4{\\mathsf{5}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq013_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 80,
+      "equation_on_page": 14,
+      "class": "embedded",
+      "confidence": 0.3106,
+      "bbox": [
+        367.13,
+        975.31,
+        385.09,
+        989.62
+      ],
+      "latex": "\\left.\\phantom{\\frac{1}{\\Lambda}}\\right.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq014_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 81,
+      "equation_on_page": 15,
+      "class": "embedded",
+      "confidence": 0.4371,
+      "bbox": [
+        280.54,
+        1003.35,
+        295.91,
+        1018.85
+      ],
+      "latex": "\\underline{{\\land}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq015_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 82,
+      "equation_on_page": 16,
+      "class": "embedded",
+      "confidence": 0.2875,
+      "bbox": [
+        365.44,
+        1003.31,
+        386.16,
+        1019.35
+      ],
+      "latex": "4.{\\overline{{3}}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq016_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 83,
+      "equation_on_page": 17,
+      "class": "embedded",
+      "confidence": 0.3693,
+      "bbox": [
+        164.14,
+        1160.76,
+        194.52,
+        1181.01
+      ],
+      "latex": "\\mathbb{A}\\mathbb{S}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq017_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 84,
+      "equation_on_page": 18,
+      "class": "embedded",
+      "confidence": 0.3674,
+      "bbox": [
+        1179.09,
+        1286.65,
+        1198.65,
+        1306.57
+      ],
+      "latex": "\\lambda",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq018_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 85,
+      "equation_on_page": 19,
+      "class": "embedded",
+      "confidence": 0.2576,
+      "bbox": [
+        1136.26,
+        1317.42,
+        1158.3,
+        1336.87
+      ],
+      "latex": "{\\mathrm{d}}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq019_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 86,
+      "equation_on_page": 20,
+      "class": "isolated",
+      "confidence": 0.8353,
+      "bbox": [
+        304.89,
+        1319.92,
+        659.7,
+        1419.43
+      ],
+      "latex": "\\mathrm{RMSE}=\\sqrt{\\frac{1}{n}\\sum_{k=1}^{n}\\left(\\dot{y}_{k}-y_{k}\\right)^{2}},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq020_isolated.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 87,
+      "equation_on_page": 21,
+      "class": "embedded",
+      "confidence": 0.4685,
+      "bbox": [
+        352.95,
+        1550.99,
+        382.03,
+        1573.42
+      ],
+      "latex": "\\mathbb{Z}(0)",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq021_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 88,
+      "equation_on_page": 22,
+      "class": "embedded",
+      "confidence": 0.4512,
+      "bbox": [
+        1058.74,
+        1806.26,
+        1077.18,
+        1828.8
+      ],
+      "latex": "\\lambda",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq022_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 89,
+      "equation_on_page": 23,
+      "class": "embedded",
+      "confidence": 0.3737,
+      "bbox": [
+        447.14,
+        1871.41,
+        465.2,
+        1891.09
+      ],
+      "latex": "\\mathbf{\\mathcal{D}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq023_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 90,
+      "equation_on_page": 24,
+      "class": "embedded",
+      "confidence": 0.6668,
+      "bbox": [
+        449.32,
+        1974.03,
+        528.04,
+        1994.24
+      ],
+      "latex": "\\lambda=\\,10",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\EWC_Glucobench\\page0005_eq024_embedded.png"
+    }
+  ]
+}

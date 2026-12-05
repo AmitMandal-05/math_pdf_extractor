@@ -1,0 +1,55 @@
+{
+  "project": "Automated Mathematical Equation Extraction from PDFs",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "vram": "4.0 GB",
+    "vram_used_training": "~1.5 GB"
+  },
+  "dataset": {
+    "name": "IBEM",
+    "documents": 600,
+    "pages": 8272,
+    "formulas": 166692,
+    "embedded": 137089,
+    "isolated": 29603,
+    "train_pages": 6840,
+    "val_pages": 1432
+  },
+  "phase1_detection": {
+    "model": "YOLOv8 Nano",
+    "model_size_mb": 5.94,
+    "parameters": 3006038,
+    "training_epochs": 25,
+    "training_time": "44 minutes",
+    "precision": 0.8931,
+    "recall": 0.8618,
+    "mAP50": 0.904,
+    "mAP50-95": 0.6981,
+    "per_class": {
+      "embedded": {
+        "precision": 0.8225,
+        "recall": 0.7392,
+        "mAP50": 0.8183
+      },
+      "isolated": {
+        "precision": 0.9637,
+        "recall": 0.9843,
+        "mAP50": 0.9898
+      }
+    },
+    "inference_speed_ms": 2.3
+  },
+  "phase2_recognition": {
+    "model": "pix2tex v0.1.4",
+    "pretrained_on": "im2latex-100k (103,556 pairs)",
+    "training_needed": false,
+    "avg_latex_recognition_rate": 100.0
+  },
+  "pipeline_results": {
+    "pdfs_tested": 8,
+    "total_pages": 54,
+    "total_equations": 930,
+    "avg_speed_sec_per_page": 38.0,
+    "offline": true
+  }
+}

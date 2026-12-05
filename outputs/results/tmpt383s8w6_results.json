@@ -1,0 +1,1885 @@
+{
+  "pdf": "C:\\Users\\stuam\\AppData\\Local\\Temp\\tmpt383s8w6.pdf",
+  "pdf_name": "tmpt383s8w6",
+  "total_pages": 7,
+  "total_equations": 125,
+  "processing_time_seconds": 108.06,
+  "confidence_threshold": 0.25,
+  "results": [
+    {
+      "page": 1,
+      "equation_id": 1,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.3204,
+      "bbox": [
+        249.4,
+        680.6,
+        289.25,
+        701.29
+      ],
+      "latex": "{\\overline{{\\mathbf{-}C}}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0001_eq001_embedded.png"
+    },
+    {
+      "page": 1,
+      "equation_id": 2,
+      "equation_on_page": 2,
+      "class": "embedded",
+      "confidence": 0.363,
+      "bbox": [
+        367.35,
+        761.48,
+        434.05,
+        784.08
+      ],
+      "latex": "\\mathrm{A}{\\cdot}\\mathrm{C}\\mathrm{L},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0001_eq002_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 3,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.396,
+      "bbox": [
+        1440.73,
+        449.88,
+        1461.78,
+        469.03
+      ],
+      "latex": "\\operatorname{d}\\!\\mathbb{I}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq001_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 4,
+      "equation_on_page": 2,
+      "class": "embedded",
+      "confidence": 0.6399,
+      "bbox": [
+        1538.18,
+        598.06,
+        1565.45,
+        619.48
+      ],
+      "latex": "X",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq002_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 5,
+      "equation_on_page": 3,
+      "class": "embedded",
+      "confidence": 0.4106,
+      "bbox": [
+        1339.02,
+        628.69,
+        1487.72,
+        659.23
+      ],
+      "latex": "W_{Q},\\,W_{K},\\,W",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq003_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 6,
+      "equation_on_page": 4,
+      "class": "isolated",
+      "confidence": 0.8138,
+      "bbox": [
+        947.23,
+        699.24,
+        1483.63,
+        736.14
+      ],
+      "latex": "Q=X W_{Q},\\qquad K=X W_{K},\\qquad V=X W_{V}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq004_isolated.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 7,
+      "equation_on_page": 5,
+      "class": "embedded",
+      "confidence": 0.3395,
+      "bbox": [
+        1056.53,
+        797.12,
+        1072.03,
+        819.61
+      ],
+      "latex": "{\\mathit{t}},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq005_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 8,
+      "equation_on_page": 6,
+      "class": "embedded",
+      "confidence": 0.293,
+      "bbox": [
+        1305.76,
+        798.21,
+        1320.47,
+        817.14
+      ],
+      "latex": "\\dot{\\mathbf{d}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq006_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 9,
+      "equation_on_page": 7,
+      "class": "embedded",
+      "confidence": 0.4164,
+      "bbox": [
+        1034.16,
+        829.0,
+        1075.26,
+        855.24
+      ],
+      "latex": "W_{0}{\\cdot}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq007_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 10,
+      "equation_on_page": 8,
+      "class": "isolated",
+      "confidence": 0.8509,
+      "bbox": [
+        1104.38,
+        866.4,
+        1326.97,
+        903.48
+      ],
+      "latex": "W_{t}^{\\prime}=W_{0}+B_{t}A_{t},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq008_isolated.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 11,
+      "equation_on_page": 9,
+      "class": "embedded",
+      "confidence": 0.326,
+      "bbox": [
+        946.1,
+        923.23,
+        977.35,
+        948.79
+      ],
+      "latex": "\\mathbf{\\}A_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq009_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 12,
+      "equation_on_page": 10,
+      "class": "embedded",
+      "confidence": 0.2502,
+      "bbox": [
+        946.3,
+        921.23,
+        988.06,
+        947.52
+      ],
+      "latex": "\\textstyle A_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq010_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 13,
+      "equation_on_page": 11,
+      "class": "embedded",
+      "confidence": 0.3657,
+      "bbox": [
+        946.57,
+        922.51,
+        1043.38,
+        948.78
+      ],
+      "latex": "A_{t}\\ \\in\\ \\mathrm{lig}^{\\prime}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq011_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 14,
+      "equation_on_page": 12,
+      "class": "embedded",
+      "confidence": 0.5762,
+      "bbox": [
+        946.94,
+        919.63,
+        1079.44,
+        947.52
+      ],
+      "latex": "A_{t}\\ \\in\\ \\mathbb{R}^{r\\times d}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq012_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 15,
+      "equation_on_page": 13,
+      "class": "embedded",
+      "confidence": 0.6197,
+      "bbox": [
+        998.52,
+        919.31,
+        1078.69,
+        946.45
+      ],
+      "latex": "\\bar{\\varepsilon}\\ \\ \\mathbb{I\\!P}T\\times d",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq013_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 16,
+      "equation_on_page": 14,
+      "class": "embedded",
+      "confidence": 0.4407,
+      "bbox": [
+        1140.03,
+        919.79,
+        1214.86,
+        946.39
+      ],
+      "latex": "B_{t}\\in\\mathbf{\\epsilon}^{*}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq014_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 17,
+      "equation_on_page": 15,
+      "class": "embedded",
+      "confidence": 0.7088,
+      "bbox": [
+        1139.75,
+        919.67,
+        1271.16,
+        947.38
+      ],
+      "latex": "B_{t}\\ \\in\\ \\mathbb{R}^{d\\times r}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq015_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 18,
+      "equation_on_page": 16,
+      "class": "embedded",
+      "confidence": 0.3256,
+      "bbox": [
+        1403.7,
+        924.93,
+        1458.53,
+        948.75
+      ],
+      "latex": "r\\ \\ll",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq016_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 19,
+      "equation_on_page": 17,
+      "class": "embedded",
+      "confidence": 0.3253,
+      "bbox": [
+        1500.71,
+        923.72,
+        1534.66,
+        948.75
+      ],
+      "latex": "\\mathbb{A}_{\\mathrm{S}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq017_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 20,
+      "equation_on_page": 18,
+      "class": "embedded",
+      "confidence": 0.3979,
+      "bbox": [
+        1118.17,
+        956.68,
+        1143.78,
+        981.67
+      ],
+      "latex": "{\\mathcal{A}}_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq018_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 21,
+      "equation_on_page": 19,
+      "class": "embedded",
+      "confidence": 0.8088,
+      "bbox": [
+        1054.24,
+        989.13,
+        1083.49,
+        1014.44
+      ],
+      "latex": "{\\boldsymbol{B}}_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq019_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 22,
+      "equation_on_page": 20,
+      "class": "embedded",
+      "confidence": 0.7744,
+      "bbox": [
+        872.52,
+        1054.73,
+        947.66,
+        1082.8
+      ],
+      "latex": "{\\mathcal{V}}_{\\mathrm{lora}}/{\\mathcal{T}}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq020_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 23,
+      "equation_on_page": 21,
+      "class": "embedded",
+      "confidence": 0.441,
+      "bbox": [
+        990.07,
+        1053.14,
+        1137.7,
+        1079.28
+      ],
+      "latex": "\\mathrm{CALoRA}\\mathrm{cCL}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq021_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 24,
+      "equation_on_page": 22,
+      "class": "isolated",
+      "confidence": 0.8464,
+      "bbox": [
+        1057.88,
+        1124.87,
+        1376.33,
+        1207.82
+      ],
+      "latex": "\\begin{array}{l}{{\\displaystyle\\begin{array}{l}{{\\displaystyle\\displaystyle\\left(\\mathcal{N}_{t}=\\mathcal{X}\\left(\\mathcal{W}_{Q0}+B_{Q t}A_{Q t}\\right),}}}\\\\ {{\\displaystyle\\quad\\displaystyle\\begin{array}{c}{{\\displaystyle\\left(\\mathcal{W}_{V0}+B_{V t}A_{V t}\\right).}}}\\end{array}}}\\end{array}\\right.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq022_isolated.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 25,
+      "equation_on_page": 23,
+      "class": "embedded",
+      "confidence": 0.3984,
+      "bbox": [
+        1524.34,
+        1255.71,
+        1567.05,
+        1282.01
+      ],
+      "latex": "Q_{t}\\quad",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq023_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 26,
+      "equation_on_page": 24,
+      "class": "embedded",
+      "confidence": 0.405,
+      "bbox": [
+        1251.86,
+        1288.42,
+        1399.4,
+        1317.75
+      ],
+      "latex": "(\\mathrm{thTOu}_{\\mathcal{Q}}\\mathbb{I h}\\ V_{t}),",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq024_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 27,
+      "equation_on_page": 25,
+      "class": "embedded",
+      "confidence": 0.3052,
+      "bbox": [
+        1359.45,
+        1289.88,
+        1399.17,
+        1314.79
+      ],
+      "latex": "V_{t}\\rfloor,",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq025_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 28,
+      "equation_on_page": 26,
+      "class": "embedded",
+      "confidence": 0.529,
+      "bbox": [
+        897.61,
+        1405.65,
+        1044.25,
+        1432.53
+      ],
+      "latex": "\\mathrm{CALoRA}{\\mathrm{-CL}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq026_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 29,
+      "equation_on_page": 27,
+      "class": "embedded",
+      "confidence": 0.3621,
+      "bbox": [
+        872.33,
+        1442.81,
+        895.91,
+        1466.04
+      ],
+      "latex": "\\mathbf{\\hat{P}}_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq027_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 30,
+      "equation_on_page": 28,
+      "class": "isolated",
+      "confidence": 0.8594,
+      "bbox": [
+        960.03,
+        1476.1,
+        1470.52,
+        1551.43
+      ],
+      "latex": "\\mathrm{Attention}_{t}=\\mathrm{Softmax}\\left(\\frac{(Q_{t}K^{\\top})\\left(\\stackrel{\\leftarrow}{\\nabla}\\right)(\\stackrel{\\leftarrow}{\\sim}\\Phi_{t})}{\\sqrt{d}}\\right)V_{t},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq028_isolated.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 31,
+      "equation_on_page": 29,
+      "class": "embedded",
+      "confidence": 0.6892,
+      "bbox": [
+        1532.95,
+        1563.38,
+        1562.0,
+        1587.42
+      ],
+      "latex": "\\Phi_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq029_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 32,
+      "equation_on_page": 30,
+      "class": "embedded",
+      "confidence": 0.3565,
+      "bbox": [
+        475.48,
+        1635.2,
+        496.18,
+        1655.54
+      ],
+      "latex": "\\boldsymbol{\\mathit{I}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq030_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 33,
+      "equation_on_page": 31,
+      "class": "embedded",
+      "confidence": 0.8303,
+      "bbox": [
+        1098.72,
+        1628.76,
+        1130.53,
+        1652.65
+      ],
+      "latex": "\\Phi_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq031_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 34,
+      "equation_on_page": 32,
+      "class": "embedded",
+      "confidence": 0.3523,
+      "bbox": [
+        136.26,
+        1669.73,
+        244.5,
+        1696.47
+      ],
+      "latex": "{\\cal D}_{1},{\\cal D}_{2},..",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq032_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 35,
+      "equation_on_page": 33,
+      "class": "embedded",
+      "confidence": 0.6595,
+      "bbox": [
+        136.52,
+        1668.31,
+        320.54,
+        1696.95
+      ],
+      "latex": "D_{1},D_{2},\\cdot\\cdot\\cdot,D_{T}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq033_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 36,
+      "equation_on_page": 34,
+      "class": "embedded",
+      "confidence": 0.8272,
+      "bbox": [
+        473.46,
+        1663.15,
+        688.46,
+        1700.5
+      ],
+      "latex": "{\\cal D}_{t}\\,\\ =\\,\\{(x_{i}^{(t)},y_{i}^{(t)})\\}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq034_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 37,
+      "equation_on_page": 35,
+      "class": "embedded",
+      "confidence": 0.7694,
+      "bbox": [
+        641.96,
+        1700.02,
+        787.37,
+        1735.59
+      ],
+      "latex": "y_{i}^{(t)}\\,\\in\\,\\,\\{0,1\\}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq035_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 38,
+      "equation_on_page": 36,
+      "class": "embedded",
+      "confidence": 0.7206,
+      "bbox": [
+        704.31,
+        1772.33,
+        731.55,
+        1795.78
+      ],
+      "latex": "D_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq036_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 39,
+      "equation_on_page": 37,
+      "class": "embedded",
+      "confidence": 0.5589,
+      "bbox": [
+        1478.15,
+        1779.24,
+        1534.87,
+        1804.9
+      ],
+      "latex": "\\quad n_{\\mathrm{cLS}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq037_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 40,
+      "equation_on_page": 38,
+      "class": "embedded",
+      "confidence": 0.7701,
+      "bbox": [
+        378.25,
+        1806.09,
+        532.13,
+        1834.08
+      ],
+      "latex": "{\\mathcal D}_{1},\\,\\cdot\\,\\cdot\\,,\\,{\\mathcal D}_{t-1}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq038_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 41,
+      "equation_on_page": 39,
+      "class": "embedded",
+      "confidence": 0.6484,
+      "bbox": [
+        1222.98,
+        1812.94,
+        1253.3,
+        1836.54
+      ],
+      "latex": "\\lambda_{t}{\\mathrm{:}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq039_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 42,
+      "equation_on_page": 40,
+      "class": "embedded",
+      "confidence": 0.6126,
+      "bbox": [
+        135.13,
+        1873.02,
+        156.62,
+        1893.68
+      ],
+      "latex": "{\\boldsymbol{\\mathit{I}}}^{\\prime}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq040_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 43,
+      "equation_on_page": 41,
+      "class": "embedded",
+      "confidence": 0.473,
+      "bbox": [
+        799.03,
+        1870.15,
+        834.4,
+        1894.47
+      ],
+      "latex": "\\mathcal{N}\\mathbb{C}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq041_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 44,
+      "equation_on_page": 42,
+      "class": "isolated",
+      "confidence": 0.8192,
+      "bbox": [
+        1110.44,
+        1850.28,
+        1322.2,
+        1886.27
+      ],
+      "latex": "\\tilde{h}_{\\mathrm{CLS}}\\ =h_{\\mathrm{CLS}}\\;{(\\hat{\\varepsilon})}\\;\\lambda_{t},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq042_isolated.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 45,
+      "equation_on_page": 43,
+      "class": "embedded",
+      "confidence": 0.5954,
+      "bbox": [
+        944.01,
+        1906.77,
+        968.31,
+        1931.36
+      ],
+      "latex": "\\lambda_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq043_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 46,
+      "equation_on_page": 44,
+      "class": "embedded",
+      "confidence": 0.7165,
+      "bbox": [
+        481.65,
+        1942.54,
+        511.16,
+        1966.64
+      ],
+      "latex": "{\\mathfrak{O}}{\\mathfrak{V}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq044_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 47,
+      "equation_on_page": 45,
+      "class": "embedded",
+      "confidence": 0.4312,
+      "bbox": [
+        735.56,
+        1941.61,
+        756.26,
+        1966.31
+      ],
+      "latex": "{\\mathit{f}},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq045_embedded.png"
+    },
+    {
+      "page": 2,
+      "equation_id": 48,
+      "equation_on_page": 46,
+      "class": "embedded",
+      "confidence": 0.4192,
+      "bbox": [
+        1373.08,
+        1943.25,
+        1390.48,
+        1966.29
+      ],
+      "latex": "\\dot{\\mathbf{d}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0002_eq046_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 49,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.5424,
+      "bbox": [
+        1205.88,
+        174.0,
+        1336.69,
+        203.72
+      ],
+      "latex": "D_{1},\\cdot\\cdot\\cdot,D_{T}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq001_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 50,
+      "equation_on_page": 2,
+      "class": "embedded",
+      "confidence": 0.3487,
+      "bbox": [
+        1225.84,
+        210.25,
+        1268.66,
+        236.44
+      ],
+      "latex": "\\scriptstyle{T\\colon1}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq002_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 51,
+      "equation_on_page": 3,
+      "class": "embedded",
+      "confidence": 0.3038,
+      "bbox": [
+        1396.09,
+        213.46,
+        1416.36,
+        234.52
+      ],
+      "latex": "\\int_{0}^{x}*",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq003_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 52,
+      "equation_on_page": 4,
+      "class": "embedded",
+      "confidence": 0.2892,
+      "bbox": [
+        1158.96,
+        243.62,
+        1185.46,
+        265.85
+      ],
+      "latex": "E{\\mathit{l}}:",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq004_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 53,
+      "equation_on_page": 5,
+      "class": "isolated",
+      "confidence": 0.8427,
+      "bbox": [
+        321.46,
+        250.49,
+        649.69,
+        292.47
+      ],
+      "latex": "\\hat{y}=\\mathrm{Softmax}(W_{t}\\bar{h}_{C1S}+b_{t}).",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq005_isolated.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 54,
+      "equation_on_page": 6,
+      "class": "embedded",
+      "confidence": 0.4795,
+      "bbox": [
+        618.75,
+        325.82,
+        637.35,
+        344.52
+      ],
+      "latex": "\\dot{\\mathbf{d}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq006_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 55,
+      "equation_on_page": 7,
+      "class": "embedded",
+      "confidence": 0.5478,
+      "bbox": [
+        956.35,
+        343.42,
+        1018.34,
+        366.04
+      ],
+      "latex": "t\\equiv1",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq007_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 56,
+      "equation_on_page": 8,
+      "class": "embedded",
+      "confidence": 0.6141,
+      "bbox": [
+        134.38,
+        418.19,
+        160.31,
+        439.46
+      ],
+      "latex": "E.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq008_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 57,
+      "equation_on_page": 9,
+      "class": "embedded",
+      "confidence": 0.3171,
+      "bbox": [
+        1377.2,
+        508.55,
+        1401.66,
+        534.21
+      ],
+      "latex": "{\\mathit{C}}_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq009_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 58,
+      "equation_on_page": 10,
+      "class": "isolated",
+      "confidence": 0.8148,
+      "bbox": [
+        354.06,
+        545.88,
+        617.45,
+        579.97
+      ],
+      "latex": "\\mathbb{Z}_{\\mathrm{total}}=\\mathbb{Z}_{\\mathrm{CE}}+\\alpha\\,\\mathbb{Z}_{\\mathrm{Brier}}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq010_isolated.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 59,
+      "equation_on_page": 11,
+      "class": "embedded",
+      "confidence": 0.6696,
+      "bbox": [
+        1437.98,
+        543.54,
+        1565.02,
+        568.16
+      ],
+      "latex": "1.\\cdot\\cdot\\cdot t-1",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq011_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 60,
+      "equation_on_page": 12,
+      "class": "embedded",
+      "confidence": 0.5533,
+      "bbox": [
+        1000.86,
+        573.17,
+        1225.42,
+        604.2
+      ],
+      "latex": "\\{A_{t},B_{t},\\Phi_{t},\\lambda_{t},\\d C_{t}\\}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq012_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 61,
+      "equation_on_page": 13,
+      "class": "embedded",
+      "confidence": 0.7253,
+      "bbox": [
+        425.75,
+        609.09,
+        474.42,
+        636.2
+      ],
+      "latex": "\\mathbb{Z}_{\\mathrm{{CF}}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq013_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 62,
+      "equation_on_page": 14,
+      "class": "embedded",
+      "confidence": 0.6201,
+      "bbox": [
+        1000.7,
+        610.55,
+        1063.3,
+        631.95
+      ],
+      "latex": "e\\longrightarrow1",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq014_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 63,
+      "equation_on_page": 15,
+      "class": "embedded",
+      "confidence": 0.4782,
+      "bbox": [
+        1106.91,
+        607.23,
+        1127.76,
+        629.6
+      ],
+      "latex": "{\\boldsymbol{E}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq015_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 64,
+      "equation_on_page": 16,
+      "class": "embedded",
+      "confidence": 0.4992,
+      "bbox": [
+        1283.34,
+        642.55,
+        1314.61,
+        665.73
+      ],
+      "latex": "\\ D_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq016_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 65,
+      "equation_on_page": 17,
+      "class": "embedded",
+      "confidence": 0.8218,
+      "bbox": [
+        1397.67,
+        641.6,
+        1557.97,
+        667.88
+      ],
+      "latex": "\\mathcal{L}_{\\mathrm{total}}=\\mathcal{L}_{\\mathrm{CE}}\\ +",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq017_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 66,
+      "equation_on_page": 18,
+      "class": "isolated",
+      "confidence": 0.9064,
+      "bbox": [
+        334.78,
+        681.13,
+        637.81,
+        775.05
+      ],
+      "latex": "\\mathcal{L}_{\\mathrm{Brier}}\\underline{{{1}}}_{\\displaystyle i=1}^{\\displaystyle N}\\Bigl(p_{i}-y_{i}\\Bigr)^{2},",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq018_isolated.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 67,
+      "equation_on_page": 19,
+      "class": "embedded",
+      "confidence": 0.3854,
+      "bbox": [
+        215.5,
+        802.93,
+        237.99,
+        824.15
+      ],
+      "latex": "\\ D i",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq019_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 68,
+      "equation_on_page": 20,
+      "class": "embedded",
+      "confidence": 0.2599,
+      "bbox": [
+        215.58,
+        797.49,
+        266.05,
+        824.49
+      ],
+      "latex": "p_{i}\\quad{\\mathrm{i}}\\qquad",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq020_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 69,
+      "equation_on_page": 21,
+      "class": "embedded",
+      "confidence": 0.7405,
+      "bbox": [
+        182.15,
+        897.88,
+        274.44,
+        921.32
+      ],
+      "latex": "\\alpha=0.3",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq021_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 70,
+      "equation_on_page": 22,
+      "class": "embedded",
+      "confidence": 0.5761,
+      "bbox": [
+        1393.48,
+        910.73,
+        1479.52,
+        934.42
+      ],
+      "latex": "\\mathbf{1},\\cdot\\cdot\\cdot,\\ell",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq022_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 71,
+      "equation_on_page": 23,
+      "class": "embedded",
+      "confidence": 0.6188,
+      "bbox": [
+        135.05,
+        960.46,
+        159.9,
+        980.95
+      ],
+      "latex": "{\\boldsymbol{F}}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq023_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 72,
+      "equation_on_page": 24,
+      "class": "embedded",
+      "confidence": 0.698,
+      "bbox": [
+        133.43,
+        1038.45,
+        576.3,
+        1067.1
+      ],
+      "latex": "\\{A^{\\vphantom{l}}Q t,B_{Q t},A_{V t},B_{V t},\\Phi_{t},\\lambda_{t},\\left(W_{t},b_{t}\\right)\\}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq024_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 73,
+      "equation_on_page": 25,
+      "class": "embedded",
+      "confidence": 0.6964,
+      "bbox": [
+        655.61,
+        1072.21,
+        789.01,
+        1099.96
+      ],
+      "latex": "1,\\cdot\\cdot\\cdot,{\\ell}-1",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq025_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 74,
+      "equation_on_page": 26,
+      "class": "embedded",
+      "confidence": 0.2519,
+      "bbox": [
+        135.56,
+        1207.17,
+        164.11,
+        1231.41
+      ],
+      "latex": "{\\mathfrak{O y}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq026_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 75,
+      "equation_on_page": 27,
+      "class": "embedded",
+      "confidence": 0.3286,
+      "bbox": [
+        1156.74,
+        1368.63,
+        1174.63,
+        1388.82
+      ],
+      "latex": "\\mathbb{G}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq027_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 76,
+      "equation_on_page": 28,
+      "class": "embedded",
+      "confidence": 0.8015,
+      "bbox": [
+        1444.36,
+        1674.35,
+        1514.9,
+        1693.43
+      ],
+      "latex": "r=4",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq028_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 77,
+      "equation_on_page": 29,
+      "class": "embedded",
+      "confidence": 0.4839,
+      "bbox": [
+        956.64,
+        1708.8,
+        1056.6,
+        1732.49
+      ],
+      "latex": "\\alpha_{1\\mathrm{ora}}=8",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq029_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 78,
+      "equation_on_page": 30,
+      "class": "embedded",
+      "confidence": 0.3773,
+      "bbox": [
+        1295.1,
+        1740.82,
+        1403.85,
+        1763.85
+      ],
+      "latex": "\\alpha\\;=\\;0.3.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq030_embedded.png"
+    },
+    {
+      "page": 3,
+      "equation_id": 79,
+      "equation_on_page": 31,
+      "class": "embedded",
+      "confidence": 0.5291,
+      "bbox": [
+        1234.1,
+        1771.91,
+        1340.73,
+        1795.99
+      ],
+      "latex": "2\\times10^{-4}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0003_eq031_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 80,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.3005,
+      "bbox": [
+        789.16,
+        198.82,
+        833.49,
+        218.68
+      ],
+      "latex": "\\operatorname{AND}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0004_eq001_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 81,
+      "equation_on_page": 2,
+      "class": "embedded",
+      "confidence": 0.4968,
+      "bbox": [
+        1432.09,
+        178.67,
+        1550.74,
+        215.28
+      ],
+      "latex": "\\frac{\\not\\to\\delta}{\\not\\to\\delta}~\\bigwedge\\langle\\Phi|\\partial\\rangle\\langle\\left.\\beta|\\psi\\right|\\left[\\left|\\Phi\\right|",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0004_eq002_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 82,
+      "equation_on_page": 3,
+      "class": "embedded",
+      "confidence": 0.3312,
+      "bbox": [
+        1175.32,
+        406.1,
+        1316.83,
+        466.13
+      ],
+      "latex": "\\left.\\frac{\\left|\\stackrel{--}\\right|_{\\xi=-\\infty}^{--}\\right|}{\\left|\\frac{\\Gamma-\\infty}{\\hbar}\\right|}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0004_eq003_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 83,
+      "equation_on_page": 4,
+      "class": "embedded",
+      "confidence": 0.5426,
+      "bbox": [
+        983.49,
+        479.94,
+        1067.1,
+        510.42
+      ],
+      "latex": "\\L_{\\mathrm{ex}{\\mathrm{y}}\\cdot\\!\\mathrm{d}}\\bar{\\Omega}^{\\mathrm{x}{\\mathrm{s}}\\!\\mid\\!\\!\\cdots",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0004_eq004_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 84,
+      "equation_on_page": 5,
+      "class": "embedded",
+      "confidence": 0.4349,
+      "bbox": [
+        1190.0,
+        476.59,
+        1283.68,
+        515.46
+      ],
+      "latex": "\\begin{array}{c l c r}{{}}&{{}}&{{}}\\\\ {{}}&{{}}&{{}}\\\\ {{\\cos^{\\sqrt{2}}^{\\sqrt{2}}^{\\sqrt{2}}}}\\end{array}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0004_eq005_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 85,
+      "equation_on_page": 6,
+      "class": "embedded",
+      "confidence": 0.4494,
+      "bbox": [
+        1239.96,
+        475.37,
+        1285.77,
+        515.89
+      ],
+      "latex": "{\\mathfrak{d}}\\otimes{\\mathfrak{d}}^{\\mathrm{gf}}\\Theta^{\\mathrm{N}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0004_eq006_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 86,
+      "equation_on_page": 7,
+      "class": "embedded",
+      "confidence": 0.3077,
+      "bbox": [
+        870.58,
+        563.7,
+        926.76,
+        585.19
+      ],
+      "latex": "\\operatorname{fig}.\\ 2.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0004_eq007_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 87,
+      "equation_on_page": 8,
+      "class": "embedded",
+      "confidence": 0.5278,
+      "bbox": [
+        1325.65,
+        1126.25,
+        1566.39,
+        1154.99
+      ],
+      "latex": "(0.8707\\quad\\longrightarrow\\quad0.9085)",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0004_eq008_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 88,
+      "equation_on_page": 9,
+      "class": "embedded",
+      "confidence": 0.3409,
+      "bbox": [
+        1069.2,
+        1227.11,
+        1132.31,
+        1255.29
+      ],
+      "latex": "\\operatorname{trig.}\\,\\ 1",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0004_eq009_embedded.png"
+    },
+    {
+      "page": 4,
+      "equation_id": 89,
+      "equation_on_page": 10,
+      "class": "embedded",
+      "confidence": 0.293,
+      "bbox": [
+        1366.04,
+        1452.87,
+        1432.25,
+        1479.42
+      ],
+      "latex": "\\operatorname{trig.}3",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0004_eq010_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 90,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.4413,
+      "bbox": [
+        1003.17,
+        231.35,
+        1026.64,
+        251.8
+      ],
+      "latex": "\\mathrm{Fl}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq001_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 91,
+      "equation_on_page": 2,
+      "class": "embedded",
+      "confidence": 0.3485,
+      "bbox": [
+        1076.86,
+        231.4,
+        1128.23,
+        253.34
+      ],
+      "latex": "\\mathrm{Brier}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq002_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 92,
+      "equation_on_page": 3,
+      "class": "embedded",
+      "confidence": 0.322,
+      "bbox": [
+        1173.41,
+        231.15,
+        1212.27,
+        251.81
+      ],
+      "latex": "\\mathrm{KCE}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq003_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 93,
+      "equation_on_page": 4,
+      "class": "embedded",
+      "confidence": 0.4514,
+      "bbox": [
+        1072.5,
+        267.16,
+        1138.21,
+        291.69
+      ],
+      "latex": "0.1239",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq004_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 94,
+      "equation_on_page": 5,
+      "class": "embedded",
+      "confidence": 0.286,
+      "bbox": [
+        984.17,
+        292.48,
+        1046.71,
+        316.67
+      ],
+      "latex": "0.8737",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq005_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 95,
+      "equation_on_page": 6,
+      "class": "embedded",
+      "confidence": 0.2623,
+      "bbox": [
+        1070.14,
+        315.59,
+        1138.2,
+        337.76
+      ],
+      "latex": "0.1170",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq006_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 96,
+      "equation_on_page": 7,
+      "class": "embedded",
+      "confidence": 0.3322,
+      "bbox": [
+        882.62,
+        342.08,
+        948.16,
+        365.33
+      ],
+      "latex": "0.8615",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq007_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 97,
+      "equation_on_page": 8,
+      "class": "embedded",
+      "confidence": 0.3729,
+      "bbox": [
+        986.35,
+        433.09,
+        1050.17,
+        456.91
+      ],
+      "latex": "0.87555",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq008_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 98,
+      "equation_on_page": 9,
+      "class": "embedded",
+      "confidence": 0.3028,
+      "bbox": [
+        705.59,
+        771.9,
+        795.83,
+        815.84
+      ],
+      "latex": "\\begin{array}{r l}{{\\frac{}{}}}&{{}\\Pi\\mathrm{{e}}(\\mathrm{I})\\mathrm{{O}}}\\\\ {\\hbar}&{{}C\\mathrm{{AL}}\\to\\mathbb{R}^{\\mathrm{{SAC}}}}\\\\ {\\mathrm{{BAIRed~CLassifit}}}\\end{array}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq009_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 99,
+      "equation_on_page": 10,
+      "class": "embedded",
+      "confidence": 0.4833,
+      "bbox": [
+        699.67,
+        780.69,
+        803.16,
+        828.05
+      ],
+      "latex": "\\scriptstyle{\\frac{\\mathbb{N}\\scriptstyle(\\log^{\\circ})}{\\int\\mathrm{{bdj}}(\\log^{\\ddagger}/\\theta)}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq010_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 100,
+      "equation_on_page": 11,
+      "class": "embedded",
+      "confidence": 0.4662,
+      "bbox": [
+        877.47,
+        881.72,
+        922.21,
+        933.75
+      ],
+      "latex": "\\frac{{\\overline{{\\pi}}}}{{\\overline{{\\tau}}}}{{\\overline{{\\tau}}}}{{\\mathfrak{o}}}{{\\mathrm{oo}}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq011_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 101,
+      "equation_on_page": 12,
+      "class": "embedded",
+      "confidence": 0.4138,
+      "bbox": [
+        224.11,
+        1040.11,
+        251.91,
+        1058.82
+      ],
+      "latex": "\\operatorname{\\mathbb{N}}({\\mathcal{C}}^{13^{13}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq012_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 102,
+      "equation_on_page": 13,
+      "class": "embedded",
+      "confidence": 0.2522,
+      "bbox": [
+        224.01,
+        1035.94,
+        267.43,
+        1058.81
+      ],
+      "latex": "\\scriptstyle{\\partial e^{2\\Phi^{\\mathrm{eJ}}^{\\mathrm{eJ}}}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq013_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 103,
+      "equation_on_page": 14,
+      "class": "embedded",
+      "confidence": 0.4706,
+      "bbox": [
+        472.77,
+        1034.39,
+        535.51,
+        1061.24
+      ],
+      "latex": "v^{0}{\\mathrm{e}}^{0}{\\mathrm{e}}^{0}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq014_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 104,
+      "equation_on_page": 15,
+      "class": "embedded",
+      "confidence": 0.4203,
+      "bbox": [
+        478.67,
+        1031.22,
+        536.15,
+        1056.3
+      ],
+      "latex": "\\operatorname{vec}^{\\oplus}\\backslash^{\\mathrm{N}}{}^{\\mathrm{g}^{\\mathrm{g}^{\\mathrm{g}^{\\mathrm{g}^{\\mathrm{g}^{\\mathrm{g}}}}}}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq015_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 105,
+      "equation_on_page": 16,
+      "class": "embedded",
+      "confidence": 0.5306,
+      "bbox": [
+        175.48,
+        1122.34,
+        196.18,
+        1141.38
+      ],
+      "latex": "{\\mathbf{3}}.",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq016_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 106,
+      "equation_on_page": 17,
+      "class": "embedded",
+      "confidence": 0.7118,
+      "bbox": [
+        1001.43,
+        1118.0,
+        1092.58,
+        1156.38
+      ],
+      "latex": "\\operatorname{\\su}_{3{\\mathrm{U}}^{3}}(\\Phi^{\\prime})",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq017_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 107,
+      "equation_on_page": 18,
+      "class": "embedded",
+      "confidence": 0.5538,
+      "bbox": [
+        1190.47,
+        1116.35,
+        1304.78,
+        1160.45
+      ],
+      "latex": "\\begin{array}{c}{{\\displaystyle\\cos\\Phi}}\\\\ {{\\scriptstyle\\lbrace\\Delta}}\\end{array}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq018_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 108,
+      "equation_on_page": 19,
+      "class": "embedded",
+      "confidence": 0.427,
+      "bbox": [
+        1265.44,
+        1113.67,
+        1305.0,
+        1152.92
+      ],
+      "latex": "s^{\\rho^{a}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq019_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 109,
+      "equation_on_page": 20,
+      "class": "embedded",
+      "confidence": 0.7089,
+      "bbox": [
+        1416.35,
+        1108.3,
+        1475.77,
+        1142.94
+      ],
+      "latex": "_{\\mathrm{JM}}\\Re^{\\mathrm{NN}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq020_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 110,
+      "equation_on_page": 21,
+      "class": "embedded",
+      "confidence": 0.3267,
+      "bbox": [
+        707.11,
+        1260.94,
+        800.57,
+        1295.55
+      ],
+      "latex": "\\begin{array}{r l}{{\\begin{array}{r l}{=}&{{}}\\end{array}}\\underbrace{\\underset{\\delta\\to\\infty}{}}\\underbrace{\\underbrace{\\sqrt{-}}_{\\delta\\delta}}_{\\delta\\delta\\delta}\\int\\overbrace{-}^{\\prime}\\bigcup_{\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta_{\\delta\\delta\\delta}}^{}}_{\\equiv\\int_{\\delta\\Delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta\\delta_{\\delta\\delta}}^{}}_{\\delta\\delta\\delta\\delta_{\\delta\\delta\\delta}^{}}\\\\ {\\scriptstyle\\operatorname*{s_{\\delta\\delta}^{\\prime}}}&{{}\\sqrt{-}\\ !}\\end{array}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq021_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 111,
+      "equation_on_page": 22,
+      "class": "embedded",
+      "confidence": 0.2611,
+      "bbox": [
+        883.22,
+        1427.45,
+        963.28,
+        1451.23
+      ],
+      "latex": "\\mathbf{\\partial}\\cdot\\mathrm{diter}_{-}\\mathbf{task}_{-}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq022_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 112,
+      "equation_on_page": 23,
+      "class": "embedded",
+      "confidence": 0.272,
+      "bbox": [
+        875.11,
+        1452.44,
+        893.76,
+        1472.93
+      ],
+      "latex": "\\frac{\\nu_{1}}{\\implies}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq023_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 113,
+      "equation_on_page": 24,
+      "class": "embedded",
+      "confidence": 0.2819,
+      "bbox": [
+        877.42,
+        1447.86,
+        894.29,
+        1473.95
+      ],
+      "latex": "\\xrightarrow[{R}]{}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq024_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 114,
+      "equation_on_page": 25,
+      "class": "embedded",
+      "confidence": 0.4515,
+      "bbox": [
+        472.52,
+        1500.59,
+        533.9,
+        1526.41
+      ],
+      "latex": "\\mathrm{_{reg}(^{19}\\sim_{\\gamma}^{18}(^{29^{19}})}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq025_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 115,
+      "equation_on_page": 26,
+      "class": "embedded",
+      "confidence": 0.5646,
+      "bbox": [
+        999.58,
+        1676.51,
+        1055.93,
+        1701.88
+      ],
+      "latex": "\\sec^{\\mathrm{G}^{\\mathrm{G}^{\\mathrm{C}^{\\mathrm{C}^{\\mathrm{C}}^{\\mathrm{C}}}}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq026_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 116,
+      "equation_on_page": 27,
+      "class": "embedded",
+      "confidence": 0.6196,
+      "bbox": [
+        1097.08,
+        1673.01,
+        1140.05,
+        1695.91
+      ],
+      "latex": "\\lambda\\Theta^{N N N}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq027_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 117,
+      "equation_on_page": 28,
+      "class": "embedded",
+      "confidence": 0.278,
+      "bbox": [
+        1173.46,
+        1681.1,
+        1248.27,
+        1709.98
+      ],
+      "latex": "\\Phi^{\\mathrm{C}}\\Phi^{\\mathrm{C}^{\\mathrm{AC}^{\\cdots}}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq028_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 118,
+      "equation_on_page": 29,
+      "class": "embedded",
+      "confidence": 0.2783,
+      "bbox": [
+        1191.89,
+        1675.25,
+        1248.64,
+        1705.76
+      ],
+      "latex": "_{\\alpha}{\\bar{\\chi}}^{\\mathrm{S}}^{\\mathrm{S}^{\\mathrm{Q}^{\\mathrm{C}}}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq029_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 119,
+      "equation_on_page": 30,
+      "class": "embedded",
+      "confidence": 0.5831,
+      "bbox": [
+        1280.8,
+        1672.31,
+        1319.29,
+        1694.19
+      ],
+      "latex": "v\\omega^{3^{5/2}}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq030_embedded.png"
+    },
+    {
+      "page": 5,
+      "equation_id": 120,
+      "equation_on_page": 31,
+      "class": "embedded",
+      "confidence": 0.4931,
+      "bbox": [
+        1374.34,
+        1674.71,
+        1405.25,
+        1692.06
+      ],
+      "latex": "\\operatorname{\\mathbb{Q}}{\\mathcal{Q}}^{\\Rightarrow}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0005_eq031_embedded.png"
+    },
+    {
+      "page": 6,
+      "equation_id": 121,
+      "equation_on_page": 1,
+      "class": "embedded",
+      "confidence": 0.2616,
+      "bbox": [
+        1065.73,
+        411.63,
+        1095.39,
+        433.02
+      ],
+      "latex": "\\Phi_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0006_eq001_embedded.png"
+    },
+    {
+      "page": 6,
+      "equation_id": 122,
+      "equation_on_page": 2,
+      "class": "embedded",
+      "confidence": 0.5434,
+      "bbox": [
+        1210.14,
+        411.51,
+        1285.47,
+        432.24
+      ],
+      "latex": "L\\times L",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0006_eq002_embedded.png"
+    },
+    {
+      "page": 6,
+      "equation_id": 123,
+      "equation_on_page": 3,
+      "class": "embedded",
+      "confidence": 0.4108,
+      "bbox": [
+        944.19,
+        445.34,
+        969.89,
+        468.75
+      ],
+      "latex": "L,",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0006_eq003_embedded.png"
+    },
+    {
+      "page": 6,
+      "equation_id": 124,
+      "equation_on_page": 4,
+      "class": "embedded",
+      "confidence": 0.2854,
+      "bbox": [
+        1213.43,
+        479.79,
+        1238.31,
+        500.14
+      ],
+      "latex": "\\Phi_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0006_eq004_embedded.png"
+    },
+    {
+      "page": 6,
+      "equation_id": 125,
+      "equation_on_page": 5,
+      "class": "embedded",
+      "confidence": 0.44,
+      "bbox": [
+        1300.56,
+        480.3,
+        1319.52,
+        499.6
+      ],
+      "latex": "\\lambda_{t}",
+      "crop_path": "C:\\Users\\stuam\\Desktop\\math_pdf_extractor\\outputs\\cropped_equations\\tmpt383s8w6\\page0006_eq005_embedded.png"
+    }
+  ]
+}
